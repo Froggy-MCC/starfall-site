@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starfall Client — Coming Soon</title>
+<meta name="description" content="Starfall Client is a Minecraft PvP client built for performance. Coming soon.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Starfall Client">
+<meta property="og:description" content="A Minecraft PvP client built for performance. Coming soon.">
+<meta name="theme-color" content="#0B0F1E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#0B0F1E; --panel:#121833; --line:#232B4D; --text:#FFFFFF; --muted:#A9B0CC; --accent:#8B7BFF; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { background: var(--bg); color: var(--text); font-family: Inter, system-ui, sans-serif; line-height: 1.6; min-height: 100vh; display: flex; flex-direction: column; }
+  a { color: var(--accent); }
+  .wrap { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 24px 0; }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: 0.04em; }
+  .brand svg { width: 36px; height: 36px; }
+  .hero { flex: 1; display: flex; align-items: center; padding: 48px 0 72px; }
+  .hero .wrap { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 20px; }
+  .mark { width: 140px; height: 140px; }
+  .pill { display: inline-block; font-family: 'Chakra Petch', sans-serif; font-weight: 500; font-size: 14px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--accent); border: 1px solid var(--line); border-radius: 999px; padding: 6px 16px; }
+  h1 { margin: 0; font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: clamp(48px, 10vw, 104px); line-height: 1; letter-spacing: 0.03em; }
+  .sub { margin: 0; font-family: 'Chakra Petch', sans-serif; font-weight: 500; font-size: clamp(16px, 2.6vw, 22px); letter-spacing: 0.5em; color: var(--accent); padding-left: 0.5em; }
+  .tagline { margin: 8px 0 0; font-size: 19px; color: var(--muted); max-width: 560px; }
+  .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 12px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 24px; border-radius: 10px; font-weight: 600; font-size: 16px; text-decoration: none; }
+  .btn-primary { background: var(--accent); color: #0B0F1E; }
+  .btn-primary:hover { background: #A396FF; }
+  .btn-ghost { border: 1px solid var(--line); color: var(--text); background: transparent; }
+  .btn-ghost:hover { border-color: var(--accent); }
+  .btn[aria-disabled="true"] { opacity: 0.7; cursor: not-allowed; }
+  .features { padding: 0 0 80px; }
+  .features h2 { font-family: 'Chakra Petch', sans-serif; font-size: 28px; margin: 0 0 20px; text-align: center; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+  .card h3 { margin: 0 0 6px; font-size: 17px; font-weight: 600; }
+  .card p { margin: 0; color: var(--muted); font-size: 15px; }
+  footer { border-top: 1px solid var(--line); padding: 24px 0; color: var(--muted); font-size: 14px; }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Starfall Client home">
+      <svg viewBox="0 0 120 120" aria-hidden="true">
+        <defs><linearGradient id="t1" x1="112" y1="8" x2="44" y2="76" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8B7BFF" stop-opacity="0"/><stop offset="1" stop-color="#8B7BFF"/></linearGradient></defs>
+        <path d="M44,70 L114,6 L54,80 Z" fill="url(#t1)"/>
+        <path d="M40,56 C43,73 46,76 62,80 C46,84 43,87 40,104 C37,87 34,84 18,80 C34,76 37,73 40,56 Z" fill="#FFFFFF"/>
+      </svg>
+      STARFALL
+    </a>
+    <a class="btn btn-ghost" href="#discord">Discord</a>
+  </div>
+</header>
+
+<main class="hero">
+  <div class="wrap">
+    <svg class="mark" viewBox="0 0 120 120" role="img" aria-label="Starfall Client logo: a falling star">
+      <defs><linearGradient id="t2" x1="112" y1="8" x2="44" y2="76" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8B7BFF" stop-opacity="0"/><stop offset="1" stop-color="#8B7BFF"/></linearGradient></defs>
+      <path d="M44,70 L114,6 L54,80 Z" fill="url(#t2)"/>
+      <path d="M30,66 L80,20" stroke="url(#t2)" stroke-width="3" stroke-linecap="round"/>
+      <path d="M58,92 L104,50" stroke="url(#t2)" stroke-width="3" stroke-linecap="round"/>
+      <path d="M40,56 C43,73 46,76 62,80 C46,84 43,87 40,104 C37,87 34,84 18,80 C34,76 37,73 40,56 Z" fill="#FFFFFF"/>
+    </svg>
+    <span class="pill">Coming soon</span>
+    <h1>STARFALL</h1>
+    <p class="sub">CLIENT</p>
+    <p class="tagline">A Minecraft PvP client built for speed. Smoother frames, a clean HUD and the tools you actually use.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#" aria-disabled="true" role="link">Download — coming soon</a>
+      <a class="btn btn-ghost" id="discord" href="#">Join the Discord</a>
+    </div>
+  </div>
+</main>
+
+<section class="features" aria-labelledby="features-title">
+  <div class="wrap">
+    <h2 id="features-title">What's coming</h2>
+    <div class="grid">
+      <div class="card"><h3>FPS boost</h3><p>Tuned for higher, steadier frame rates.</p></div>
+      <div class="card"><h3>Clean HUD</h3><p>FPS, CPS, coords and armor, placed where you want them.</p></div>
+      <div class="card"><h3>Keystrokes &amp; zoom</h3><p>The PvP essentials, built in.</p></div>
+      <div class="card"><h3>Custom menus</h3><p>A fresh title screen and a click-GUI to switch modules on and off.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Starfall Client</span>
+    <span>Not affiliated with Mojang or Microsoft.</span>
+  </div>
+</footer>
+</body>
+</html>
